@@ -48,9 +48,6 @@ Backend geliştirme, yazılım mimarisi ve modern teknolojilerle ilgileniyorum. 
 
 ---
 
-## GitHub İstatistikleri
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mycomputerlight&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mycomputerlight&layout=compact&theme=tokyonight&hide_border=true)
 
