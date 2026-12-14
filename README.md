@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0B1C2D,50:312E81,100:1E40AF&height=200&section=header&text=EMINE%20ARDIC&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Bilgisayar%20Muhendisligi%20%7C%20Yazilim%20Gelistirme&descSize=16&descAlignY=62)
+
 
 # Merhaba, ben Emine Ardıç
 
